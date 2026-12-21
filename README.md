@@ -1,6 +1,8 @@
 [![Homepage](./images/giveup.jpg)](https://fatsnk.github.io/fatsnk/)
 <br><img src="./images/fork.jpg" width="160" alt="fork"/>
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
 通知公告
 
 目前使用比较稳定，可满足日常使用，暂时不打算新增功能，以维护为主，后续如果有好的想法会继续更新。暂时不会有agent功能，增加回复等待时间，消耗token翻倍，付出这样的代价也提升不了多少回复质量，性价比极低。
